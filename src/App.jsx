@@ -8,7 +8,7 @@ import HeroSection from './components/HeroSection'
 export default function App() {
   return (
     <div>
-      <header className='mb-40'>
+      <header className=''>
         <Header></Header>
       </header>
       <main>
