@@ -8,7 +8,7 @@ import TaskBoard from './components/task/TaskBoard'
 
 export default function App() {
   return (
-    <div className=''>
+    <div className='max-w-6xl mx-auto'>
       <header className=''>
         <Header></Header>
       </header>

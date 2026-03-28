@@ -1,4 +1,4 @@
-import LWSLogo from '../assets/lws-logo-en.svg';
+import sharafat from '../assets/sharafat-rohoman.png';
 
 export default function Header() {
     return (
@@ -6,8 +6,8 @@ export default function Header() {
             <div className="container mx-auto flex items-center justify-between gap-x-6">
                 <a href="/">
                     <img
-                        className="h-[45px]"
-                        src={LWSLogo}
+                        className="h-[45px] w-30 rounded-xl"
+                        src={sharafat}
                         alt="Lws"
                     />
                 </a>

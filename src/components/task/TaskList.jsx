@@ -1,6 +1,6 @@
 import { FaStar } from "react-icons/fa";
 
-export default function TaskList({ tasks,onEdit }) {
+export default function TaskList({ tasks, onEdit, onDelete, onFav }) {
     console.log(tasks)
 
 
@@ -41,7 +41,7 @@ export default function TaskList({ tasks,onEdit }) {
                             key={task.id}
                             className="border-b border-[#2E3443] [&>td]:align-baseline [&>td]:px-4 [&>td]:py-2 ">
                             <td className="text-center">
-                                <button >
+                                <button onClick={() => onFav(task.id)}>
                                     {task.isFavorite ? (
                                         <FaStar color="yellow" />
                                     ) : (
@@ -68,14 +68,15 @@ export default function TaskList({ tasks,onEdit }) {
                             <td>
                                 <div className="flex items-center justify-center space-x-3">
                                     <button
+                                        onClick={() => onDelete(task.id)}
                                         className="text-red-500"
-                                        
+
                                     >
                                         Delete
                                     </button>
                                     <button
                                         className="text-blue-500"
-                                        onClick={()=>onEdit(task)}
+                                        onClick={() => onEdit(task)}
                                     >
                                         Edit
                                     </button>
