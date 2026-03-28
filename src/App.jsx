@@ -4,15 +4,17 @@ import React from 'react'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import HeroSection from './components/HeroSection'
+import TaskBoard from './components/task/TaskBoard'
 
 export default function App() {
   return (
-    <div>
+    <div className=''>
       <header className=''>
         <Header></Header>
       </header>
-      <main>
+      <main className='flex flex-col justify-center items-center'>
         <HeroSection></HeroSection>
+        <TaskBoard></TaskBoard>
       </main>
       <footer>
         <Footer></Footer>
